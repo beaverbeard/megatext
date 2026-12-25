@@ -1,0 +1,134 @@
+{
+  "publication_date": "2026-12-25",
+  "skills": [
+    {
+      "slug": "agranovsky",
+      "url": "https://github.com/beaverbeard/agranovsky",
+      "archive": "agranovsky.zip",
+      "sha256": "d4ce6ef20aa21df671c12d987fcc8598f131bf6bb96a884f1356fa3dbced6ff3",
+      "version": "1.1.0",
+      "public_commit": "5b80d588a2e58ed3df6338e03e3e98ceec83b91b",
+      "release_url": "https://github.com/beaverbeard/agranovsky/releases/tag/v1.1.0",
+      "release_commit": "3011867cfcccfffbfd0ea9f1aca3fadc6c35046e",
+      "license": "licenses/agranovsky.txt",
+      "license_sha256": "33723bc880055f737eb6fd8ef91dec70ae9e0f9460114835a3af64241a557b9d",
+      "upstream_skill_sha256": "8ed2a750d2ab49187f7c7b501182ee0c077eb4e2bdbc34d69f8cd3392493a75c",
+      "copied": []
+    },
+    {
+      "slug": "bakhtin",
+      "url": "https://github.com/beaverbeard/bakhtin",
+      "archive": "bakhtin.zip",
+      "sha256": "2843d955a7199017ae9d2ed7c1714a863cc601db8ad4896f76a54a3ffa831a67",
+      "version": "1.2.0",
+      "public_commit": "5ddd80a19ff82c08490d5640d54098fcd6b5be8c",
+      "release_url": "https://github.com/beaverbeard/bakhtin/releases/tag/v1.2.0",
+      "release_commit": "0d2f1c3493f672d5519dd8b9190e30485ff12b30",
+      "license": "licenses/agranovsky.txt",
+      "license_sha256": "33723bc880055f737eb6fd8ef91dec70ae9e0f9460114835a3af64241a557b9d",
+      "upstream_skill_sha256": "376e737a754f4c958fe3acdbd6f7a79ba4a126b0b0b49ab62d5061f98951013b",
+      "copied": []
+    },
+    {
+      "slug": "chukovsky",
+      "url": "https://github.com/beaverbeard/chukovsky",
+      "archive": "chukovsky.zip",
+      "sha256": "ac59fc06cb916c01a620d09bf803fec614ee8c2fa1c4127b2e4642c8faae9016",
+      "version": "1.1.0",
+      "public_commit": "093e5c2470f2be6a9be30589d1e8a20f8b0edecb",
+      "release_url": "https://github.com/beaverbeard/chukovsky/releases/tag/v1.1.0",
+      "release_commit": "f55644f598e074e84e0ef8f1738863effdeab7f1",
+      "license": "licenses/agranovsky.txt",
+      "license_sha256": "33723bc880055f737eb6fd8ef91dec70ae9e0f9460114835a3af64241a557b9d",
+      "upstream_skill_sha256": "607b864a65dbeb5d3c72e477a64e229207c5ba80677cda8c18cfdb728895424f",
+      "copied": []
+    },
+    {
+      "slug": "milchin",
+      "url": "https://github.com/beaverbeard/milchin",
+      "archive": "milchin.zip",
+      "sha256": "ce49fe6114730664a7d192b66213ecf1ac19dbdb4a969faca49117985b560441",
+      "version": "1.1.0",
+      "public_commit": "4cec3ac50be04ba016891c0851738279ebc5336d",
+      "release_url": "https://github.com/beaverbeard/milchin/releases/tag/v1.1.0",
+      "release_commit": "a897911546f6b0874d034909612cbfc7f08baefc",
+      "license": "licenses/agranovsky.txt",
+      "license_sha256": "33723bc880055f737eb6fd8ef91dec70ae9e0f9460114835a3af64241a557b9d",
+      "upstream_skill_sha256": "71dc6cfee9e2b8d35ca8426e6a8d435c8d45c86336ef3a107f64ea8b3968b20d",
+      "copied": [
+        {
+          "path": "scripts/milchin.py",
+          "sha256": "5918ef1a04c689fe2d06284651ceeb2e56c09c280299e19dad465d2d1b0c6dd4",
+          "source_url": "https://github.com/beaverbeard/milchin/blob/4cec3ac50be04ba016891c0851738279ebc5336d/.claude/skills/milchin/milchin.py"
+        }
+      ]
+    },
+    {
+      "slug": "redkollegiya",
+      "url": "https://github.com/beaverbeard/redkollegiya",
+      "archive": "redkollegiya.zip",
+      "sha256": "53a307d358e64013c9818b7d44e9fc8ab6fa9904aa9a3862fb58982cac37ad44",
+      "version": "1.2.0",
+      "public_commit": "24aaab68ecf97bb73070a5c49ed53e2997235646",
+      "release_url": "https://github.com/beaverbeard/redkollegiya/releases/tag/v1.2.0",
+      "release_commit": "4f42737babfd748627bf183667675e57cc18ddd0",
+      "license": "licenses/agranovsky.txt",
+      "license_sha256": "33723bc880055f737eb6fd8ef91dec70ae9e0f9460114835a3af64241a557b9d",
+      "upstream_skill_sha256": "5811ddc7a82730bccff1e8983c7893b6aa69a7bbec83be360653898ede3c3760",
+      "copied": []
+    },
+    {
+      "slug": "rozental",
+      "url": "https://github.com/beaverbeard/rozental",
+      "archive": "rozental.zip",
+      "sha256": "3a76f264d76f0d8a0ba6eae5d7622fa8916c15320a288b040f7e96a848b2bed3",
+      "version": "1.1.0",
+      "public_commit": "991e3fa1044a9b1d1cb56dc2c027f6e2bcd043eb",
+      "release_url": "https://github.com/beaverbeard/rozental/releases/tag/v1.1.0",
+      "release_commit": "a7895eeabd7f0101f24f6d2db0707e69a47ccd48",
+      "license": "licenses/agranovsky.txt",
+      "license_sha256": "33723bc880055f737eb6fd8ef91dec70ae9e0f9460114835a3af64241a557b9d",
+      "upstream_skill_sha256": "715e042a183e6c58de776f4286c82e5cafb00154cacd2a335dd8fd0093781402",
+      "copied": []
+    },
+    {
+      "slug": "slopotron",
+      "url": "https://github.com/beaverbeard/slopotron",
+      "archive": "slopotron.zip",
+      "sha256": "7d2ae623020f3e5f23ee7ac3f9e9092fa14170d6c1cd1a04440d989b49fb5e80",
+      "version": "1.2.0",
+      "public_commit": "a2d7a24ce0c04614e6c456cb38709d0a30d132e8",
+      "release_url": "https://github.com/beaverbeard/slopotron/releases/tag/v1.2.0",
+      "release_commit": "2fc5922a0e62f525bdf72f7404e50bbb9d072e01",
+      "license": "licenses/agranovsky.txt",
+      "license_sha256": "33723bc880055f737eb6fd8ef91dec70ae9e0f9460114835a3af64241a557b9d",
+      "upstream_skill_sha256": "7fd28ec470ff753bd42d87ae371800758035e81d5cb659824beab85575f9d1f8",
+      "copied": [
+        {
+          "path": "scripts/compare.py",
+          "sha256": "ac50516c6214c879eb386b35cdd767d3e1644557cc15ab4053bb7f065b348ca8",
+          "source_url": "https://github.com/beaverbeard/slopotron/blob/a2d7a24ce0c04614e6c456cb38709d0a30d132e8/.claude/skills/slopotron/scripts/compare.py"
+        }
+      ]
+    },
+    {
+      "slug": "vinogradov",
+      "url": "https://github.com/beaverbeard/vinogradov",
+      "archive": "vinogradov.zip",
+      "sha256": "a0c31a1e46fe120902c3a1f62e46c12fc1501d7ebc1872e2e1614f3da58c4e76",
+      "version": "1.2.0",
+      "public_commit": "9fcad2939aa03110f7a01e2e3d7602185f898da9",
+      "release_url": "https://github.com/beaverbeard/vinogradov/releases/tag/v1.2.0",
+      "release_commit": "e18a5586c3bf509681cffd310bc9527de243f6fa",
+      "license": "licenses/vinogradov.txt",
+      "license_sha256": "0efa706af9bc58d76c25e0a23cbff071e339b8410a6b8869c0a3d1f45dfd78fd",
+      "upstream_skill_sha256": "672ad0a9a8ff993b320493d7eb8de493f63031e0d582b83752e78daba8b3bf0d",
+      "copied": []
+    }
+  ],
+  "typograf_license": {
+    "path": "licenses/typograf.txt",
+    "url": "https://api.github.com/repos/typograf/typograf/git/blobs/b5bf5726fd670a9c240489d380b34bcc2afeb82d",
+    "sha256": "9b1a6461a9f29cb03aca57315cd600f356c104f05a3640f54b90e6bd4406e3d3"
+  }
+}

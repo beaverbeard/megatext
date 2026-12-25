@@ -1,0 +1,4 @@
+interface:
+  display_name: "Мегатекст"
+  short_description: "Письмо, редактура и фактчек на русском"
+  default_prompt: "$megatext Помоги довести этот русский текст до готовой версии."
