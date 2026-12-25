@@ -1,3 +1,5 @@
+![Megatext — a robot assembled from editorial tools](assets/megatext-social.jpg)
+
 # Megatext
 
 **A little Voltron-style skill for writing in Russian.**
