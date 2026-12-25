@@ -18,11 +18,61 @@ Megatext writes in plain Russian with a neutral style by default and cuts bureau
 4. **Proofreads.** It cuts AI slop and bureaucratic language. It gets empty introductions to the point and checks whether big conclusions have any support. It fixes errors and, when Python is available, tidies up quotation marks, dashes, and spacing.
 5. **Hands back the result.** Usually that’s the finished piece. A fact-check comes back with verdicts and sources. Anything that calls for the author’s judgment is flagged separately.
 
-## What to ask for
+## Worked examples
 
-- “Turn these talking points into a five-minute talk in Russian for people new to the project. Open with the problem we were trying to solve.”
-- “Here’s a draft article. Bring the main point forward and cut repetition and bureaucratic language. Keep my style, the exact quote, and the links.”
-- “Check the numbers in this paragraph against the attached report. Give me the page for each figure. Flag anything the report doesn’t support.”
+These are actual Codex outputs in Russian, using fictional source material. The prompts are summarized in English.
+
+### 1. Draft a notice from notes
+
+**Request.** Write a short notice for residents. Water will be temporarily shut off for scheduled maintenance on Wednesday from 10:00 to 13:00, in the second entrance only. The source notes use bureaucratic wording.
+
+**Megatext’s output**
+
+> В среду с 10:00 до 13:00 воду отключат только во втором подъезде из-за планового технического обслуживания.
+
+The result tells residents when and where the outage will happen and gives the reason in one sentence.
+
+### 2. Edit a draft without losing its conditions
+
+**Request.** Edit the draft lightly. Keep both bullet points and the quote verbatim.
+
+<details>
+<summary>Original draft in Russian</summary>
+
+~~~markdown
+## Вводная
+
+По предварительной оценке мы можем принять до 12 заявок, если зал подтвердят. В контексте всего вышесказанного, собственно говоря, хочется отметить, что это решение является очень важным шагом вперёд.
+
+- Условия — [в памятке](https://example.org/a_(b)?T=X#section).
+- Координатор написал: «Пока  без гарантий».
+~~~
+
+</details>
+
+**Megatext’s output**
+
+~~~markdown
+## Вводная
+
+По предварительной оценке, если зал подтвердят, мы сможем принять до 12 заявок.
+
+- Условия — [в памятке](https://example.org/a_(b)?T=X#section).
+- Координатор написал: «Пока  без гарантий».
+~~~
+
+The edit removes a generic claim about progress. It preserves the preliminary estimate, the condition about the venue, the cap of 12 applications, the full URL, and both spaces inside the quote.
+
+### 3. Check facts without web access
+
+**Request.** Check whether 24 people took part in the pilot and whether 72% of them returned. The attached log records 24 participants on day one, which is the day the draft is about. Web access is off.
+
+**Megatext’s output**
+
+> - **В пилоте участвовали 24 человека. Подтверждено по предоставленному документу.** В строке 4 «Журнала пилота» указано «Участников первого дня: 24». В черновике пилот — это первый день.
+> - **72% участников вернулись. Не проверено.** В строке 4 нет данных о том, сколько участников вернулись.
+
+The log supports the participant count. It provides no evidence for the return rate.
 
 ## Install in Codex
 
