@@ -11,7 +11,7 @@ SKILL = ROOT / "megatext"
 def main():
     target = ROOT / "megatext.zip"
     staging = target.with_suffix(".zip.tmp")
-    files = ("SKILL.md", "README.md", "assets/cover.jpg", "agents/openai.yaml",
+    files = ("SKILL.md", "LICENSE", "README.md", "assets/cover.jpg", "agents/openai.yaml",
              "references/writing.md", "references/facts.md", "references/finish.md",
              "scripts/finish.py", "scripts/milchin.py", "scripts/compare.py",
              "licenses/sources.json", "licenses/agranovsky.txt", "licenses/vinogradov.txt",

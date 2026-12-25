@@ -250,3 +250,7 @@ You can install individual skills or run them together through Redkollegiya. It 
 ### The riidaktor newsletter
 
 In *рИИдактор*, we write in Russian about working with AI in an editorial team. We cover how to give an agent a clear brief, help it pick up a writer’s style, and catch a fact it made up. Try the techniques on a draft you’re already working on. [Subscribe to the newsletter →](https://redaktozavr.ru/rAIdactor?utm_source=skills)
+
+## License
+
+The project is licensed under the [MIT License](LICENSE). The licenses and attributions for bundled components remain in [megatext/licenses/](megatext/licenses/).
