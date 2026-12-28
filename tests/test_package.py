@@ -74,10 +74,27 @@ class TypographyTests(unittest.TestCase):
                 self.assertNotEqual(result.returncode, 0)
                 self.assertEqual(result.stdout, b"")
 
+    def test_version_and_ambiguous_suffix_survive_in_prose(self):
+        result = self.invoke("Пакет v2.4.1-3 на iPhone 5с. Вес 5кг.")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(result.stdout.decode(), "Пакет v2.4.1-3 на iPhone 5с. Вес 5 кг.")
+
+    def test_compare_spots_deadline_and_separate_fee(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            before, after = (Path(temporary) / name for name in ("before.txt", "after.txt"))
+            before.write_text("До пятницы включительно. Выезд оплачивается отдельно.", encoding="utf-8")
+            after.write_text("До пятницы. Выезд входит в цену.", encoding="utf-8")
+            result = run("compare.py", before, after)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        changes = {(change["kind"], change["change"]) for change in json.loads(result.stdout)}
+        self.assertIn(("граница срока", "пропало"), changes)
+        self.assertIn(("состав суммы: отдельно", "пропало"), changes)
+        self.assertIn(("состав суммы: входит", "появилось"), changes)
+
     def test_upstream_typography_selftest(self):
         result = run("milchin.py", "--selftest")
         self.assertEqual(result.returncode, 0, result.stdout.decode())
-        self.assertIn(b"87 PASS, 0 FAIL", result.stdout)
+        self.assertIn(b"105 PASS, 0 FAIL", result.stdout)
 
     def test_compare_spots_lost_condition_and_changed_number(self):
         with tempfile.TemporaryDirectory() as temporary:
