@@ -1,4 +1,7 @@
-![Мегатекст — робот с редакторскими инструментами](assets/megatext-social.jpg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/megatext-ru-dark.png">
+  <img src="assets/megatext-ru-light.png" alt="Мегатекст" width="1280">
+</picture>
 
 # Мегатекст
 

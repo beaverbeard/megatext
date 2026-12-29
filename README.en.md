@@ -1,4 +1,7 @@
-![Megatext — a robot assembled from editorial tools](assets/megatext-social.jpg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/megatext-en-dark.png">
+  <img src="assets/megatext-en-light.png" alt="Megatext" width="1280">
+</picture>
 
 # Megatext
 
